@@ -1,0 +1,17 @@
+[project]
+name = "dqn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "argparse>=1.4.0",
+    "datetime>=6.0",
+    "flappy-bird-gymnasium>=0.4.0",
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.5",
+    "pyyaml>=6.0.3",
+    "tensorflow>=2.20.0",
+    "torch>=2.9.1",
+    "torchvision>=0.24.1",
+]
